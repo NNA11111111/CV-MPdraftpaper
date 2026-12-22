@@ -1,0 +1,21 @@
+MAST_s100
+   mạng gốc                                   AUC  92.61 | APCER  11.0 BPCER  23.9 ACER  17.4
+   Mahalanobis tới người thật nơi mới         AUC  84.85 | APCER   0.0 BPCER  98.9 ACER  49.4
+   cosine tới người thật nơi mới              AUC  90.31 | APCER  13.6 BPCER  31.8 ACER  22.7
+   mạng gốc + Mahalanobis                     AUC  90.92 | APCER   0.0 BPCER  90.9 ACER  45.5
+   mạng gốc + cosine                          AUC  92.16 | APCER  13.3 BPCER  26.1 ACER  19.7
+   trần trên: học lại đầu ra, có mẫu giả      AUC  98.89 | APCER   1.1 BPCER  17.0 ACER   9.1
+CleanAux_s100
+   mạng gốc                                   AUC  90.85 | APCER  15.2 BPCER  22.7 ACER  18.9
+   Mahalanobis tới người thật nơi mới         AUC  88.43 | APCER   0.0 BPCER  98.9 ACER  49.4
+   cosine tới người thật nơi mới              AUC  88.40 | APCER  11.7 BPCER  34.1 ACER  22.9
+   mạng gốc + Mahalanobis                     AUC  91.55 | APCER   0.0 BPCER  89.8 ACER  44.9
+   mạng gốc + cosine                          AUC  90.30 | APCER  11.4 BPCER  28.4 ACER  19.9
+   trần trên: học lại đầu ra, có mẫu giả      AUC  98.79 | APCER   0.8 BPCER  27.3 ACER  14.0
+CE_s102
+   mạng gốc                                   AUC  90.14 | APCER  15.9 BPCER  23.9 ACER  19.9
+   Mahalanobis tới người thật nơi mới         AUC  89.30 | APCER   0.0 BPCER  97.7 ACER  48.9
+   cosine tới người thật nơi mới              AUC  89.95 | APCER  14.8 BPCER  26.1 ACER  20.5
+   mạng gốc + Mahalanobis                     AUC  92.57 | APCER   0.4 BPCER  80.7 ACER  40.5
+   mạng gốc + cosine                          AUC  90.37 | APCER  14.8 BPCER  26.1 ACER  20.5
+   trần trên: học lại đầu ra, có mẫu giả      AUC  91.13 | APCER   8.7 BPCER  29.5 ACER  19.1

@@ -1,0 +1,32 @@
+CASIA: 59 mẫu thật để chỉnh, của 20 người
+   q= 5%: APCER  36.2 BPCER   9.6 ACER 22.86
+   q=10%: APCER  28.4 BPCER  14.2 ACER 21.32
+   q=15%: APCER  21.9 BPCER  19.7 ACER 20.79
+   q=20%: APCER  17.0 BPCER  23.8 ACER 20.41
+   q=25%: APCER  12.4 BPCER  29.4 ACER 20.90
+   q=30%: APCER  10.2 BPCER  33.3 ACER 21.77
+   q=35%: APCER   8.0 BPCER  37.2 ACER 22.58
+   q=40%: APCER   6.4 BPCER  40.8 ACER 23.62
+LCC: 405 mẫu thật để chỉnh, của 25 người
+   q= 5%: APCER  54.3 BPCER   9.1 ACER 31.68
+   q=10%: APCER  37.9 BPCER  16.2 ACER 27.05
+   q=15%: APCER  29.9 BPCER  21.8 ACER 25.86
+   q=20%: APCER  23.6 BPCER  26.9 ACER 25.23
+   q=25%: APCER  18.7 BPCER  32.0 ACER 25.34
+   q=30%: APCER  15.2 BPCER  36.5 ACER 25.86
+   q=35%: APCER  11.8 BPCER  42.0 ACER 26.94
+   q=40%: APCER   9.6 BPCER  47.0 ACER 28.33
+Chọn q trên LCC -> q=20%, áp cho CASIA: APCER 17.0 BPCER 23.8 ACER 20.41
+Chọn q trên CASIA -> q=20%, áp cho LCC: APCER 23.6 BPCER 26.9 ACER 25.23
+CASIA, chỉ ảnh thật, q=20%,  1 người: ACER 25.03 (5%-95% 18.2-40.3) APCER 12.2
+CASIA, chỉ ảnh thật, q=20%,  2 người: ACER 22.81 (5%-95% 17.8-30.1) APCER 14.5
+CASIA, chỉ ảnh thật, q=20%,  3 người: ACER 21.85 (5%-95% 18.0-26.7) APCER 15.5
+CASIA, chỉ ảnh thật, q=20%,  5 người: ACER 21.30 (5%-95% 17.6-24.6) APCER 16.2
+CASIA, chỉ ảnh thật, q=20%, 10 người: ACER 20.82 (5%-95% 17.6-23.5) APCER 16.7
+CASIA, chỉ ảnh thật, q=20%, 20 người: ACER 20.41 (5%-95% 17.0-23.5) APCER 17.0
+LCC, chỉ ảnh thật, q=20%,  1 người: ACER 31.17 (5%-95% 24.0-44.6) APCER 20.5
+LCC, chỉ ảnh thật, q=20%,  2 người: ACER 28.29 (5%-95% 23.8-36.4) APCER 24.9
+LCC, chỉ ảnh thật, q=20%,  3 người: ACER 27.54 (5%-95% 23.7-34.3) APCER 24.4
+LCC, chỉ ảnh thật, q=20%,  5 người: ACER 26.53 (5%-95% 23.6-30.8) APCER 23.8
+LCC, chỉ ảnh thật, q=20%, 10 người: ACER 25.71 (5%-95% 23.2-28.1) APCER 23.6
+LCC, chỉ ảnh thật, q=20%, 20 người: ACER 25.32 (5%-95% 22.7-27.5) APCER 23.6

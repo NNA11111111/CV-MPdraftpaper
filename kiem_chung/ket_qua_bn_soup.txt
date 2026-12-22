@@ -1,0 +1,3 @@
+MAST_s100
+   gốc                        AUC 92.61 | ngưỡng P1: APCER 11.0 BPCER 23.9 ACER 17.4
+   BN, mọi ảnh train, a=0.3     AUC 91.26 | ngưỡng P1: APCER 13.6 BPCER 23.9 ACER 18.8

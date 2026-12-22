@@ -1,0 +1,79 @@
+
+==============================================================================
+1. THAM SỐ VÀ MACs CỦA MiniFASNetV2 (đầu vào 80x80, 2 lớp)
+==============================================================================
+đầu PAD bias=False: 434,432 tham số | 40,718,092 MACs | 0.08144 GFLOPs
+đầu PAD bias=True : 434,434 tham số | 40,718,092 MACs | 0.08144 GFLOPs
+Bài báo ghi:      434,434 tham số | 40,810,892 MACs | 0.08162 GFLOPs
+Ba đầu phụ (11+5+40 đầu ra, có bias): 7,224  | báo cáo: 441,658-434,434 = 7,224
+
+==============================================================================
+2. KIỂM ĐỊNH T GHÉP CẶP THEO SEED (n = 3, từ mean ± SD đã công bố)
+==============================================================================
+So sánh                               t  p 2 phía     KTC 95% theo seed  seed cần (80%)
+Clean+Aux - CE-only   | LCC        1.77     0.219        [-1.36; +3.26]              10
+Clean+Aux - CE-only   | CASIA      6.79     0.021        [+0.89; +3.97]               3
+MAST - Clean+Aux      | LCC        1.86     0.205        [-0.99; +2.49]               9
+MAST - Clean+Aux      | CASIA      2.22     0.157        [-0.85; +2.67]               7
+MAST - MAST w/o Gate  | LCC        0.15     0.896        [-2.52; +2.70]            1071
+MAST - MAST w/o Gate  | CASIA      0.60     0.610        [-4.45; +5.89]              68
+Lưu ý: 'seed cần' giả định kích thước hiệu ứng quan sát được là đúng; với n=3 ước lượng này rất thô.
+n= 5 seed: phát hiện được (80% lực) hiệu ứng >= 1.69 x SD, tức >= 1.18 pp nếu SD=0.70
+n=10 seed: phát hiện được (80% lực) hiệu ứng >= 1.00 x SD, tức >= 0.70 pp nếu SD=0.70
+
+==============================================================================
+3. TÍNH NHẤT QUÁN: tương quan seed suy ra từ SD, và giá trị từng seed của MAST-PAD
+==============================================================================
+  corr(Aux,CE) LCC  : +0.18 (hợp lệ)
+  corr(Aux,CE) CASIA: +0.94 (hợp lệ)
+  corr(MAST,Aux) LCC  : -0.41 (hợp lệ)
+  corr(MAST,Aux) CASIA: +0.99 (hợp lệ)
+  corr(MAST,NoGate) LCC  : -0.03 (hợp lệ)
+  corr(MAST,NoGate) CASIA: -0.32 (hợp lệ)
+  LCC  : seed 42 = 85.76; hai seed còn lại suy ra ~ 86.20 và 86.01
+  CASIA: seed 42 = 92.45; hai seed còn lại suy ra ~ 93.52 và 90.75
+
+==============================================================================
+4. ĐIỂM VẬN HÀNH TẠI NGƯỠNG NGUỒN (có trong báo cáo, KHÔNG có trong bài báo)
+==============================================================================
+  LCC  : FA=1661/16853 -> APCER 9.8558%  | FR=810/1941 -> BPCER 41.7311% KTC95 [39.6; 43.9] | ACER 25.79%
+  CASIA: FA=4/268 -> APCER 1.4925%  | FR=44/90 -> BPCER 48.8889% KTC95 [38.8; 59.0] | ACER 25.19%
+  Sai số chuẩn AUC (Hanley-McNeil, coi mẫu độc lập) LCC  : ±0.54 pp
+  Sai số chuẩn AUC (Hanley-McNeil, coi mẫu độc lập) CASIA: ±2.01 pp
+  CASIA: 360 video = 30 chủ thể x 12 video; 90 thật = 30x3, 270 giả = 30x9 -> khớp cấu trúc TẬP TEST CHÍNH THỨC
+
+==============================================================================
+5. VÌ SAO GATE KHÔNG TẠO KHÁC BIỆT
+==============================================================================
+  Tỷ lệ mở gate p = 0.8321 (seed 100, epoch 11). L_gate - L_nogate = (1-p)(L_active - L_inactive)
+  Hệ số (1-p) = 0.1679; trọng số mỗi mẫu active: 0.25/p = 0.300 so với 0.25 của no-gate (x1.20)
+
+==============================================================================
+6. HÌNH HỌC BA DẢI PHỔ (lưới 80x80, sigma = 0.10)
+==============================================================================
+  LOW : tâm r=0.083 = 0.059 chu kỳ/pixel (Nyquist theo trục = 0.5 -> r=0.707)
+  MID : tâm r=0.250 = 0.177 chu kỳ/pixel (Nyquist theo trục = 0.5 -> r=0.707)
+  HIGH: tâm r=0.417 = 0.295 chu kỳ/pixel (Nyquist theo trục = 0.5 -> r=0.707)
+  Hệ số Fourier có r > 0.617 (HIGH chỉ còn suy giảm <= 14% mức đỉnh): 40.5% lưới tần số
+  Suy giảm tại r=0.707 (Nyquist trục), gain 0.65: HIGH nhân 0.995
+  Độ trùng dải (cosine): LOW-MID 0.56 | MID-HIGH 0.52 | LOW-HIGH 0.08
+  Năng lượng AC bị thay đổi với ảnh có phổ 1/f^2, gain 0.775 (MÔ PHỎNG, chưa phải ảnh thật):
+    LOW : 2.681%  (gấp 5.1 lần HIGH)
+    MID : 0.949%  (gấp 1.8 lần HIGH)
+    HIGH: 0.528%  (gấp 1.0 lần HIGH)
+
+==============================================================================
+6b. MÂU THUẪN TÂM DẢI PHỔ: công thức trong bài so với nhãn Hình 2.5 và 3.4 của báo cáo
+==============================================================================
+  LOW : bài 0.0833 | hình 0.12 | lệch +0.0367 (+44%) | năng lượng bị đổi 2.681% -> 2.246%
+  MID : bài 0.2500 | hình 0.29 | lệch +0.0400 (+16%) | năng lượng bị đổi 0.949% -> 0.791%
+  HIGH: bài 0.4167 | hình 0.45 | lệch +0.0333 (+8%) | năng lượng bị đổi 0.528% -> 0.486%
+
+==============================================================================
+7. CÁC DÒNG BỊ BỎ SÓT Ở NGUỒN [17] (README kprokofi, huấn luyện trên CelebA-Spoof, thử LCC-FASD)
+==============================================================================
+  MN3_large              AUC  92.1 (+6.11 so MAST-PAD) |  3.02M ( 6.95x) | 0.15 GFLOPs ( 1.84x)
+  MN3_large_075          AUC  89.2 (+3.21 so MAST-PAD) |  1.86M ( 4.28x) | 0.10 GFLOPs ( 1.23x)
+  MN3_small              AUC  88.9 (+2.91 so MAST-PAD) |  1.00M ( 2.30x) | 0.04 GFLOPs ( 0.49x)
+  MN3_small_075          AUC  87.9 (+1.91 so MAST-PAD) |  0.60M ( 1.38x) | 0.03 GFLOPs ( 0.37x)
+  AENet (bài có trích)   AUC  86.8 (+0.81 so MAST-PAD) | 11.22M (25.83x) | 3.64 GFLOPs (44.60x)
