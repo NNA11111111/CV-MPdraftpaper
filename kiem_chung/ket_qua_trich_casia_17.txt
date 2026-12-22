@@ -1,0 +1,18 @@
+CE 100 train: lệch lớn nhất 0.048 trên 240 video | test: lệch lớn nhất 0.048 trên 360 video | 9s
+CE 101 train: lệch lớn nhất 0.074 trên 240 video | test: lệch lớn nhất 0.049 trên 360 video | 38s
+CE 102 train: lệch lớn nhất 0.040 trên 240 video | test: lệch lớn nhất 0.049 trên 360 video | 15s
+CE 105 train: lệch lớn nhất 0.048 trên 240 video | test: lệch lớn nhất 0.061 trên 360 video | 18s
+CleanAux 100 train: lệch lớn nhất 0.042 trên 240 video | test: lệch lớn nhất 0.064 trên 360 video | 10s
+CleanAux 101 train: lệch lớn nhất 0.047 trên 240 video | test: lệch lớn nhất 0.045 trên 360 video | 10s
+CleanAux 102 train: lệch lớn nhất 0.044 trên 240 video | test: lệch lớn nhất 0.052 trên 360 video | 15s
+WBST 100 train: lệch lớn nhất 0.043 trên 240 video | test: lệch lớn nhất 0.064 trên 360 video | 44s
+WBST 101 train: lệch lớn nhất 0.053 trên 240 video | test: lệch lớn nhất 0.060 trên 360 video | 12s
+WBST 102 train: lệch lớn nhất 0.056 trên 240 video | test: lệch lớn nhất 0.067 trên 360 video | 91s
+NoGate 100 train: lệch lớn nhất 0.056 trên 240 video | test: lệch lớn nhất 0.074 trên 360 video | 48s
+NoGate 101 train: lệch lớn nhất 0.048 trên 240 video | test: lệch lớn nhất 0.050 trên 360 video | 39s
+NoGate 105 train: lệch lớn nhất 0.047 trên 240 video | test: lệch lớn nhất 0.051 trên 360 video | 34s
+MAST 100 train: lệch lớn nhất 0.062 trên 240 video | test: lệch lớn nhất 0.057 trên 360 video | 33s
+MAST 101 train: lệch lớn nhất 0.068 trên 240 video | test: lệch lớn nhất 0.047 trên 360 video | 30s
+MAST 102 train: lệch lớn nhất 0.061 trên 240 video | test: lệch lớn nhất 0.082 trên 360 video | 47s
+MAST 105 train: lệch lớn nhất 0.056 trên 240 video | test: lệch lớn nhất 0.047 trên 360 video | 40s
+XONG

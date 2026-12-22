@@ -1,0 +1,7 @@
+# Dữ liệu và trọng số: tải riêng theo README, không đưa lên repo
+du_lieu/
+*.npz
+*.pth
+*.zip
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,6 @@
+MAST_s100     train  1655 khung | lệch trung vị 0.0128, 99% 0.0679, lớn nhất 0.1087 logit | tương quan 0.999993 | đổi quyết định 1 khung
+MAST_s100     test   2408 khung | lệch trung vị 0.0120, 99% 0.0678, lớn nhất 0.1126 logit | tương quan 0.999992 | đổi quyết định 1 khung
+CleanAux_s100 train  1655 khung | lệch trung vị 0.0100, 99% 0.0584, lớn nhất 0.0950 logit | tương quan 0.999994 | đổi quyết định 1 khung
+CleanAux_s100 test   2408 khung | lệch trung vị 0.0104, 99% 0.0607, lớn nhất 0.1088 logit | tương quan 0.999992 | đổi quyết định 2 khung
+CE_s102       train  1655 khung | lệch trung vị 0.0141, 99% 0.0622, lớn nhất 0.0965 logit | tương quan 0.999993 | đổi quyết định 0 khung
+CE_s102       test   2408 khung | lệch trung vị 0.0143, 99% 0.0652, lớn nhất 0.0926 logit | tương quan 0.999992 | đổi quyết định 0 khung

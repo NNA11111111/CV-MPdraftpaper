@@ -1,0 +1,15 @@
+{
+  "khoa_luc": "2026-12-23, truoc khi co bat ky ket qua hoc lai lop cuoi nao tren LCC va tren 14 checkpoint con lai",
+  "da_xem_truoc_do": "3 checkpoint (MAST s100, CleanAux s100, CE s102) tren CASIA; C=0.01 co chuan hoa duoc chon tu lan tham do nay",
+  "luot_chay": "17: CE va MAST s100/101/102/105; CleanAux va WBST s100/101/102; NoGate s100/101/105",
+  "du_lieu": {
+    "CASIA": "chinh tren train (20 nguoi), cham tren test (30 nguoi khac), diem video = trung binh khung, >=4 khung",
+    "LCC": "chinh tren development (chi 9/25 nguoi co ca anh that va gia, lay mau trong 9 nguoi nay), cham tren evaluation, theo anh"
+  },
+  "so_nguoi": 5, "so_lan_chon_ngau_nhien": 20, "hat_giong": 0,
+  "moc_so_sanh": "nguong = phan vi 20% diem nguoi that cua dung 5 nguoi do",
+  "phuong_phap": "chuan hoa dac trung 128 chieu bang trung binh/do lech cua tap chinh; hoi quy logistic L2, C=0.01, can bang lop; nguong 0",
+  "tieu_chi_dat": "ACER giam them >=5 diem so voi moc, tren CA HAI bo, o it nhat 80% (14/17) so luot (moi luot tinh trung binh 20 lan chon)",
+  "phu": ["so nguoi 1,2,3,5,9/10,20", "C chon bang bo-tung-nguoi trong tap chinh", "so sanh theo cach huan luyen", "so chieu hieu dung cua dac trung"],
+  "khong_duoc": ["doi C, so nguoi hay tieu chi sau khi xem so", "bo luot xau"]
+}

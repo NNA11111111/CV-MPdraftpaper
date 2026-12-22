@@ -1,0 +1,22 @@
+
+CASIA: từng mô hình đơn: AUC 88.91 (min 86.23, max 92.59) ACER 20.41
+  gộp 3 seed của CE-only    : AUC 88.25 -> 88.86 | ACER 20.90 -> 20.83
+  gộp 3 seed của Clean+Aux  : AUC 89.70 -> 90.36 | ACER 21.15 -> 21.21
+  gộp 2 seed của Không gate : AUC 89.38 -> 90.19 | ACER 19.70 -> 17.61
+  gộp 3 seed của MAST-PAD   : AUC 89.49 -> 90.19 | ACER 20.39 -> 19.51
+  gộp 3 seed của WBST       : AUC 89.56 -> 90.29 | ACER 19.19 -> 18.75
+  gộp 2 mô hình bất kỳ: AUC 89.44 ± 1.25 | ACER 19.97 ± 1.47
+  gộp 3 mô hình bất kỳ: AUC 89.55 ± 0.91 | ACER 19.67 ± 1.05
+  gộp 5 mô hình bất kỳ: AUC 89.87 ± 0.72 | ACER 19.42 ± 1.01
+  gộp cả 17: AUC 89.96 | APCER 15.5 BPCER 21.6 ACER 18.56
+
+LCC: từng mô hình đơn: AUC 82.15 (min 80.57, max 85.00) ACER 25.23
+  gộp 3 seed của CE-only    : AUC 81.07 -> 81.82 | ACER 26.66 -> 26.42
+  gộp 3 seed của Clean+Aux  : AUC 82.10 -> 82.85 | ACER 25.27 -> 25.18
+  gộp 2 seed của Không gate : AUC 82.68 -> 83.24 | ACER 24.54 -> 23.53
+  gộp 3 seed của MAST-PAD   : AUC 82.96 -> 83.71 | ACER 24.58 -> 24.06
+  gộp 3 seed của WBST       : AUC 82.93 -> 83.66 | ACER 24.68 -> 24.19
+  gộp 2 mô hình bất kỳ: AUC 82.82 ± 0.80 | ACER 24.69 ± 0.95
+  gộp 3 mô hình bất kỳ: AUC 82.98 ± 0.61 | ACER 24.56 ± 0.77
+  gộp 5 mô hình bất kỳ: AUC 83.14 ± 0.41 | ACER 24.34 ± 0.55
+  gộp cả 17: AUC 83.33 | APCER 20.9 BPCER 26.4 ACER 23.65

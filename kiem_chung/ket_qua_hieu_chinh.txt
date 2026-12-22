@@ -1,0 +1,57 @@
+
+=== CASIA: 17 lượt, 352 mẫu chấm (88 thật) ===
+Ngưỡng nguồn    : APCER  1.40 BPCER 61.50 ACER 31.45 ± 2.44
+Ngưỡng chỉnh    : APCER 20.52 BPCER 20.79 ACER 20.66 ± 2.08
+Mức giảm ACER   : 10.80 ± 2.60 | nhỏ nhất 6.06, lớn nhất 14.39 | số lượt giảm 17/17
+              E0     E1  n
+ph                        
+CE-only    33.33  21.84  3
+Clean+Aux  29.73  21.40  3
+MAST-PAD   30.43  20.39  3
+WBST       31.69  19.19  3
+Chênh lệch lớn nhất giữa các CÁCH HUẤN LUYỆN: 3.60 (ngưỡng nguồn), 2.65 (ngưỡng chỉnh)
+Mức giảm trung bình theo seed: {100: 11.17, 101: 10.27, 102: 10.65, 105: 11.24} p=0.0000
+
+=== LCC: 17 lượt, 7564 mẫu chấm (314 thật) ===
+Ngưỡng nguồn    : APCER  8.17 BPCER 49.23 ACER 28.70 ± 1.54
+Ngưỡng chỉnh    : APCER 22.27 BPCER 29.26 ACER 25.77 ± 1.71
+Mức giảm ACER   : 2.93 ± 1.71 | nhỏ nhất 0.73, lớn nhất 7.18 | số lượt giảm 17/17
+              E0     E1  n
+ph                        
+CE-only    30.29  28.07  3
+Clean+Aux  29.38  25.35  3
+MAST-PAD   28.33  24.63  3
+WBST       27.21  24.97  3
+Chênh lệch lớn nhất giữa các CÁCH HUẤN LUYỆN: 3.08 (ngưỡng nguồn), 3.43 (ngưỡng chỉnh)
+Mức giảm trung bình theo seed: {100: 1.83, 101: 3.09, 102: 4.48, 105: 2.46} p=0.0137
+
+=== CASIA: cần bao nhiêu người để chỉnh ngưỡng? (200 lần chọn ngẫu nhiên, mọi lượt) ===
+   1 người: ACER 24.23 (5%-95%: 18.8-34.1) | so với ngưỡng nguồn -7.22 | tệ hơn ngưỡng nguồn 9.1% số lần
+   2 người: ACER 23.10 (5%-95%: 18.2-31.2) | so với ngưỡng nguồn -8.35 | tệ hơn ngưỡng nguồn 4.8% số lần
+   3 người: ACER 22.68 (5%-95%: 18.2-28.8) | so với ngưỡng nguồn -8.77 | tệ hơn ngưỡng nguồn 2.5% số lần
+   5 người: ACER 21.92 (5%-95%: 17.8-26.9) | so với ngưỡng nguồn -9.53 | tệ hơn ngưỡng nguồn 0.9% số lần
+  10 người: ACER 21.26 (5%-95%: 17.8-24.4) | so với ngưỡng nguồn -10.19 | tệ hơn ngưỡng nguồn 0.0% số lần
+  20 người: ACER 20.66 (5%-95%: 17.3-23.3) | so với ngưỡng nguồn -10.80 | tệ hơn ngưỡng nguồn 0.0% số lần
+
+=== Chỉnh ngưỡng CHỈ BẰNG ẢNH NGƯỜI THẬT (không cần mẫu tấn công) và có ràng buộc APCER ===
+CASIA: ngưỡng nguồn APCER 1.4 BPCER 61.5 ACER 31.5
+  chỉ người thật, BPCER mục tiêu  5%: APCER  36.2 BPCER   9.6 ACER  22.9 | giảm ở 17/17 lượt
+  chỉ người thật, BPCER mục tiêu 10%: APCER  28.4 BPCER  14.2 ACER  21.3 | giảm ở 17/17 lượt
+  chỉ người thật, BPCER mục tiêu 20%: APCER  17.0 BPCER  23.8 ACER  20.4 | giảm ở 17/17 lượt
+  chỉ người thật, BPCER mục tiêu 30%: APCER  10.2 BPCER  33.3 ACER  21.8 | giảm ở 17/17 lượt
+  có mẫu tấn công, APCER mục tiêu  5%: APCER   5.5 BPCER  43.9 ACER  24.7 | giảm ở 17/17 lượt
+  có mẫu tấn công, APCER mục tiêu 10%: APCER   8.9 BPCER  35.8 ACER  22.4 | giảm ở 17/17 lượt
+LCC: ngưỡng nguồn APCER 8.2 BPCER 49.2 ACER 28.7
+  chỉ người thật, BPCER mục tiêu  5%: APCER  54.3 BPCER   9.1 ACER  31.7 | giảm ở 1/17 lượt
+  chỉ người thật, BPCER mục tiêu 10%: APCER  37.9 BPCER  16.2 ACER  27.1 | giảm ở 14/17 lượt
+  chỉ người thật, BPCER mục tiêu 20%: APCER  23.6 BPCER  26.9 ACER  25.2 | giảm ở 17/17 lượt
+  chỉ người thật, BPCER mục tiêu 30%: APCER  15.2 BPCER  36.5 ACER  25.9 | giảm ở 17/17 lượt
+  có mẫu tấn công, APCER mục tiêu  5%: APCER   3.6 BPCER  65.5 ACER  34.5 | giảm ở 0/17 lượt
+  có mẫu tấn công, APCER mục tiêu 10%: APCER   7.1 BPCER  52.3 ACER  29.7 | giảm ở 3/17 lượt
+
+=== CASIA test theo kiểu tấn công (trung bình 17 lượt): APCER ngưỡng nguồn -> ngưỡng chỉnh ===
+               o     m
+attack_type           
+cut          0.6  18.9
+replay       1.1  18.3
+warped       2.5  24.2

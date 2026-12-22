@@ -1,0 +1,33 @@
+
+MAST_s100: thành phần lớn nhất chiếm 37.2% phương sai, số chiều hiệu dụng 6.20, AUC gốc 92.6
+   5 người, đặc trưng nguyên     C=0.0001 : AUC 93.7 ACER 17.3
+   5 người, đặc trưng nguyên     C=0.01   : AUC 97.7 ACER 9.4
+   5 người, đặc trưng nguyên     C=1      : AUC 97.9 ACER 7.8
+   5 người, đặc trưng nguyên     C=100    : AUC 97.5 ACER 9.4
+   5 người, đặc trưng chuẩn hóa  C=0.0001 : AUC 95.1 ACER 14.7
+   5 người, đặc trưng chuẩn hóa  C=0.01   : AUC 98.2 ACER 7.2
+   5 người, đặc trưng chuẩn hóa  C=1      : AUC 97.8 ACER 7.8
+   5 người, đặc trưng chuẩn hóa  C=100    : AUC 97.1 ACER 9.2
+   đối chứng xáo nhãn: ACER 45.5 (kỳ vọng khoảng 50)
+
+CleanAux_s100: thành phần lớn nhất chiếm 31.3% phương sai, số chiều hiệu dụng 7.91, AUC gốc 90.9
+   5 người, đặc trưng nguyên     C=0.0001 : AUC 92.4 ACER 18.4
+   5 người, đặc trưng nguyên     C=0.01   : AUC 97.8 ACER 8.9
+   5 người, đặc trưng nguyên     C=1      : AUC 98.0 ACER 8.5
+   5 người, đặc trưng nguyên     C=100    : AUC 97.7 ACER 8.3
+   5 người, đặc trưng chuẩn hóa  C=0.0001 : AUC 94.8 ACER 15.3
+   5 người, đặc trưng chuẩn hóa  C=0.01   : AUC 98.3 ACER 7.5
+   5 người, đặc trưng chuẩn hóa  C=1      : AUC 97.8 ACER 8.6
+   5 người, đặc trưng chuẩn hóa  C=100    : AUC 96.6 ACER 10.0
+   đối chứng xáo nhãn: ACER 47.7 (kỳ vọng khoảng 50)
+
+CE_s102: thành phần lớn nhất chiếm 91.9% phương sai, số chiều hiệu dụng 1.18, AUC gốc 90.1
+   5 người, đặc trưng nguyên     C=0.0001 : AUC 90.5 ACER 20.1
+   5 người, đặc trưng nguyên     C=0.01   : AUC 90.8 ACER 19.6
+   5 người, đặc trưng nguyên     C=1      : AUC 92.9 ACER 17.1
+   5 người, đặc trưng nguyên     C=100    : AUC 96.8 ACER 10.9
+   5 người, đặc trưng chuẩn hóa  C=0.0001 : AUC 90.6 ACER 20.1
+   5 người, đặc trưng chuẩn hóa  C=0.01   : AUC 91.3 ACER 19.1
+   5 người, đặc trưng chuẩn hóa  C=1      : AUC 95.3 ACER 14.2
+   5 người, đặc trưng chuẩn hóa  C=100    : AUC 96.5 ACER 11.6
+   đối chứng xáo nhãn: ACER 51.0 (kỳ vọng khoảng 50)

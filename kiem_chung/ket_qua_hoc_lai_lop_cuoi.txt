@@ -1,0 +1,21 @@
+MAST_s100
+   1 người | chỉ chỉnh ngưỡng: AUC 92.6 ACER  21.6 | học lại lớp cuối: AUC 95.3 (thấp nhất 89.9) APCER 10.5 BPCER 21.8 ACER  16.1 (cao nhất 33.0)
+   2 người | chỉ chỉnh ngưỡng: AUC 92.6 ACER  19.2 | học lại lớp cuối: AUC 96.1 (thấp nhất 94.6) APCER 11.5 BPCER 13.1 ACER  12.3 (cao nhất 16.7)
+   3 người | chỉ chỉnh ngưỡng: AUC 92.6 ACER  19.7 | học lại lớp cuối: AUC 97.2 (thấp nhất 95.5) APCER  9.4 BPCER 11.5 ACER  10.4 (cao nhất 14.0)
+   5 người | chỉ chỉnh ngưỡng: AUC 92.6 ACER  18.8 | học lại lớp cuối: AUC 97.6 (thấp nhất 95.5) APCER  7.3 BPCER 11.4 ACER   9.4 (cao nhất 12.9)
+  10 người | chỉ chỉnh ngưỡng: AUC 92.6 ACER  18.0 | học lại lớp cuối: AUC 98.4 (thấp nhất 97.7) APCER  6.2 BPCER  7.7 ACER   7.0 (cao nhất 9.3)
+  20 người | chỉ chỉnh ngưỡng: AUC 92.6 ACER  16.1 | học lại lớp cuối: AUC 98.9 (thấp nhất 98.9) APCER  4.9 BPCER  5.7 ACER   5.3 (cao nhất 5.3)
+CleanAux_s100
+   1 người | chỉ chỉnh ngưỡng: AUC 90.9 ACER  22.9 | học lại lớp cuối: AUC 95.0 (thấp nhất 89.0) APCER 10.9 BPCER 21.5 ACER  16.2 (cao nhất 34.1)
+   2 người | chỉ chỉnh ngưỡng: AUC 90.9 ACER  20.2 | học lại lớp cuối: AUC 96.3 (thấp nhất 93.5) APCER  9.2 BPCER 14.7 ACER  11.9 (cao nhất 17.2)
+   3 người | chỉ chỉnh ngưỡng: AUC 90.9 ACER  20.1 | học lại lớp cuối: AUC 97.4 (thấp nhất 95.3) APCER  7.4 BPCER 13.3 ACER  10.4 (cao nhất 17.2)
+   5 người | chỉ chỉnh ngưỡng: AUC 90.9 ACER  19.9 | học lại lớp cuối: AUC 97.8 (thấp nhất 96.6) APCER  6.2 BPCER 11.5 ACER   8.8 (cao nhất 11.0)
+  10 người | chỉ chỉnh ngưỡng: AUC 90.9 ACER  18.8 | học lại lớp cuối: AUC 98.5 (thấp nhất 97.7) APCER  5.2 BPCER  7.2 ACER   6.2 (cao nhất 8.7)
+  20 người | chỉ chỉnh ngưỡng: AUC 90.9 ACER  18.8 | học lại lớp cuối: AUC 98.8 (thấp nhất 98.8) APCER  3.4 BPCER  5.7 ACER   4.5 (cao nhất 4.5)
+CE_s102
+   1 người | chỉ chỉnh ngưỡng: AUC 90.1 ACER  24.4 | học lại lớp cuối: AUC 90.6 (thấp nhất 90.3) APCER 11.8 BPCER 30.6 ACER  21.2 (cao nhất 33.7)
+   2 người | chỉ chỉnh ngưỡng: AUC 90.1 ACER  20.8 | học lại lớp cuối: AUC 90.6 (thấp nhất 90.3) APCER 15.7 BPCER 24.3 ACER  20.0 (cao nhất 21.6)
+   3 người | chỉ chỉnh ngưỡng: AUC 90.1 ACER  20.3 | học lại lớp cuối: AUC 90.7 (thấp nhất 90.5) APCER 13.2 BPCER 26.4 ACER  19.8 (cao nhất 21.4)
+   5 người | chỉ chỉnh ngưỡng: AUC 90.1 ACER  20.1 | học lại lớp cuối: AUC 90.8 (thấp nhất 90.4) APCER 13.5 BPCER 25.8 ACER  19.6 (cao nhất 20.8)
+  10 người | chỉ chỉnh ngưỡng: AUC 90.1 ACER  20.1 | học lại lớp cuối: AUC 90.9 (thấp nhất 90.8) APCER 14.0 BPCER 26.2 ACER  20.1 (cao nhất 20.8)
+  20 người | chỉ chỉnh ngưỡng: AUC 90.1 ACER  20.1 | học lại lớp cuối: AUC 91.1 (thấp nhất 91.1) APCER 13.3 BPCER 26.1 ACER  19.7 (cao nhất 19.7)
