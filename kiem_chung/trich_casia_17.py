@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Trích đặc trưng CASIA cho 17 mạng, so điểm video với file nhóm đã lưu. Chạy: python trich_casia_17.py <thư mục f_*.csv>"""
+"""Trích đặc trưng CASIA cho 17 mạng, so điểm video với file đã lưu. Chạy: python trich_casia_17.py <thư mục f_*.csv>"""
 import glob, json, os, sys, time
 import cv2, numpy as np, pandas as pd, torch
 from mang import ANH, LUOT, cat_mat, dac_trung, nap

@@ -78,7 +78,7 @@ class Net(nn.Module):
 
 
 def cat_mat(im, box, scale=1.5):
-    """Cùng hình học với hàm mini_crop_bgr trong notebook của nhóm."""
+    """Cùng hình học với hàm mini_crop_bgr trong notebook huấn luyện."""
     H, W = im.shape[:2]
     x1, y1, x2, y2 = box
     w, h = x2 - x1, y2 - y1

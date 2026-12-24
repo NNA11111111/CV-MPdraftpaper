@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
-# Tải 17 checkpoint gốc (khoảng 32 MB) từ lịch sử repo face-auth vào du_lieu/checkpoint.
+# Tải 17 checkpoint (khoảng 32 MB) vào du_lieu/checkpoint.
+# Cách dùng: NGUON=<địa chỉ thư mục chứa checkpoint> bash kiem_chung/tai_checkpoint.sh
 set -euo pipefail
 cd "$(dirname "$0")/.."
 D="${1:-du_lieu/checkpoint}"; mkdir -p "$D"
-B="https://raw.githubusercontent.com/locngodev6205/face-auth/b9f3dc6a5df6458d7877fc16805cc97f1b881b27/md/source_of_truth/outputs"
+B="${NGUON:?Hãy đặt biến NGUON là địa chỉ thư mục chứa checkpoint}"
 tai() { curl -sfL --retry 3 -o "$D/$1.pth" "$B/$2/best.pth" && echo "đã tải $1"; }
 for s in 100 101 102; do
   tai "CleanAux_s$s" "notebook_18/s$s/C_FULL_crop15"

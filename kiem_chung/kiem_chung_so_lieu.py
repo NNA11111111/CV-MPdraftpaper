@@ -179,7 +179,7 @@ for k, c1, c2 in (("LOW", 1/12, .12), ("MID", 1/4, .29), ("HIGH", 5/12, .45)):
     print(f"  {k:4}: bài {c1:.4f} | hình {c2:.2f} | lệch {c2-c1:+.4f} ({100*(c2-c1)/c1:+.0f}%) | năng lượng bị đổi {100*e1:.3f}% -> {100*e2:.3f}%")
 
 # ---------------------------------------------------------------- 7. Bảng đối chiếu bỏ sót
-tieu_de("7. CÁC DÒNG BỊ BỎ SÓT Ở NGUỒN [17] (README kprokofi, huấn luyện trên CelebA-Spoof, thử LCC-FASD)")
+tieu_de("7. CÁC DÒNG BỊ BỎ SÓT Ở NGUỒN [17] (README light-weight-face-anti-spoofing, huấn luyện trên CelebA-Spoof, thử LCC-FASD)")
 for ten, auc, mp, gf in (("MN3_large", 92.1, 3.02, .15), ("MN3_large_075", 89.2, 1.86, .10),
                          ("MN3_small", 88.9, 1.0, .04), ("MN3_small_075", 87.9, .6, .03),
                          ("AENet (bài có trích)", 86.8, 11.22, 3.64)):
