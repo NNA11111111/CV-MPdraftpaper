@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Trích đặc trưng LCC cho 17 mạng, so từng ảnh với điểm nhóm đã lưu. Chạy: python trich_lcc_17.py <phần i> <tổng n>"""
+"""Trích đặc trưng LCC cho 17 mạng, so từng ảnh với điểm đã lưu. Chạy: python trich_lcc_17.py <phần i> <tổng n>"""
 import glob, os, re, sys, time
 import numpy as np, pandas as pd, torch
 from mang import G, LUOT, dac_trung, nap

@@ -70,7 +70,7 @@ n=10 seed: phát hiện được (80% lực) hiệu ứng >= 1.00 x SD, tức >=
   HIGH: bài 0.4167 | hình 0.45 | lệch +0.0333 (+8%) | năng lượng bị đổi 0.528% -> 0.486%
 
 ==============================================================================
-7. CÁC DÒNG BỊ BỎ SÓT Ở NGUỒN [17] (README kprokofi, huấn luyện trên CelebA-Spoof, thử LCC-FASD)
+7. CÁC DÒNG BỊ BỎ SÓT Ở NGUỒN [17] (README light-weight-face-anti-spoofing, huấn luyện trên CelebA-Spoof, thử LCC-FASD)
 ==============================================================================
   MN3_large              AUC  92.1 (+6.11 so MAST-PAD) |  3.02M ( 6.95x) | 0.15 GFLOPs ( 1.84x)
   MN3_large_075          AUC  89.2 (+3.21 so MAST-PAD) |  1.86M ( 4.28x) | 0.10 GFLOPs ( 1.23x)

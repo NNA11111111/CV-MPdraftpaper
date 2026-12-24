@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Cắt mặt LCC-FASD theo khung mặt nhóm đã lưu -> lcc_crop.npz (development + evaluation)."""
+"""Cắt mặt LCC-FASD theo khung mặt đã lưu -> lcc_crop.npz (development + evaluation)."""
 import glob, json, os, re, sys, zipfile
 from concurrent.futures import ThreadPoolExecutor
 import cv2, numpy as np

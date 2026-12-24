@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""V1: chạy lại 3 checkpoint trên ảnh CASIA gốc, so từng khung hình với điểm nhóm đã lưu.
+"""V1: chạy lại 3 checkpoint trên ảnh CASIA gốc, so từng khung hình với điểm đã lưu.
 
 Dùng lại khung mặt (bbox) đã lưu trong frame_predictions.csv nên không cần bộ phát hiện SCRFD.
 Chạy:  python v1_chay_lai_checkpoint.py <thư mục chứa f_<tên>_<train|test>.csv>
@@ -79,7 +79,7 @@ class Net(nn.Module):
 
 
 def cat_mat(im, box, scale=1.5):
-    """Cùng hình học với hàm mini_crop_bgr trong notebook của nhóm."""
+    """Cùng hình học với hàm mini_crop_bgr trong notebook huấn luyện."""
     H, W = im.shape[:2]
     x1, y1, x2, y2 = box
     w, h = x2 - x1, y2 - y1

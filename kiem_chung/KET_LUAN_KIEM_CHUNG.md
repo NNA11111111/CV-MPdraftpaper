@@ -20,7 +20,7 @@ Hai bộ cho kết quả ngược nhau, nên không thể viết thành kết lu
 
 - Học lại lớp cuối giảm lỗi ở 17/17 lượt trên cả hai bộ, và thắng mốc "chỉnh ngưỡng có dùng ảnh giả" ở 17/17 lượt trên cả hai bộ.
 - Đối chứng xáo nhãn cho ACER khoảng 50%, tức là không có rò rỉ dữ liệu rõ ràng.
-- Điểm chạy lại của 17 mạng khớp file cũ của nhóm (LCC: tương quan 0,99999, lệch tối đa khoảng 0,16 logit).
+- Điểm chạy lại của 17 mạng khớp file gốc (LCC: tương quan 0,99999, lệch tối đa khoảng 0,16 logit).
 
 ## Điều bất lợi
 

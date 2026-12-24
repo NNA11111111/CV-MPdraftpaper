@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Tính lại thống kê MAST-PAD từ artifact gốc của nhóm (repo face-auth, commit b9f3dc6a5d).
+"""Tính lại thống kê MAST-PAD từ các file kết quả gốc.
 
 Chạy:  python thong_ke_tu_artifact.py artifact_goc
 Số 'theo bài' của seed 42 là SUY RA từ mean/SD trong bài, vì repo không có artifact seed 42.

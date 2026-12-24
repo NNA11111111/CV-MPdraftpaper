@@ -3,7 +3,7 @@
 
 CASIA: chỉnh trên train (20 người), chấm trên test (30 người khác).
 LCC  : chỉnh trên development (25 người), chấm trên evaluation (100 người khác).
-Không huấn luyện lại gì, chỉ dùng dự đoán đã lưu của nhóm.
+Không huấn luyện lại gì, chỉ dùng dự đoán đã lưu.
 
 Chạy:  python hieu_chinh_nguong.py
 """
