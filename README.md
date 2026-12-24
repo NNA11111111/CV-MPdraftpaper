@@ -8,11 +8,12 @@ Dự án huấn luyện một mạng rất nhỏ (434 nghìn tham số) để ph
 | **Mạng** | MiniFASNetV2, 434.434 tham số, ảnh vào 80×80 |
 | **Dữ liệu** | Huấn luyện trên CelebA-Spoof, chấm trên LCC-FASD và CASIA-FASD |
 | **Quy mô** | 5 cách huấn luyện, 17 lượt chạy |
+| **Phụ trách** | [NNA11111111](https://github.com/NNA11111111) |
 | **Trạng thái** | Đã dừng ngày 23/12/2026, lưu lại để tham khảo |
 
 > **Kết luận ngắn:** phương pháp MAST-PAD không tốt hơn rõ rệt so với cách huấn luyện đơn giản hơn. Vấn đề lớn nhất khi đổi môi trường là ngưỡng quyết định bị lệch, khiến hơn một nửa người thật bị từ chối.
 
-**Mục lục:** [Bài toán](#1-bài-toán) · [Phương pháp](#2-phương-pháp) · [Kết quả](#3-kết-quả) · [Cấu trúc repo](#4-cấu-trúc-repo) · [Cách chạy](#5-cách-chạy) · [Lưu ý](#6-lưu-ý-khi-dùng-lại) · [Thuật ngữ](#7-thuật-ngữ) · [Nguồn](#8-nguồn-và-giấy-phép)
+**Mục lục:** [Bài toán](#1-bài-toán) · [Phương pháp](#2-phương-pháp) · [Kết quả](#3-kết-quả) · [Cấu trúc repo](#4-cấu-trúc-repo) · [Cách chạy](#5-cách-chạy) · [Lưu ý](#6-lưu-ý-khi-dùng-lại) · [Thuật ngữ](#7-thuật-ngữ) · [Nguồn](#8-nguồn-tham-khảo)
 
 ---
 
@@ -236,10 +237,9 @@ Mở notebook trong `training/` trên Kaggle, bật GPU, gắn các bộ dữ li
 | Seed | Số khởi tạo ngẫu nhiên. Đổi seed thì kết quả huấn luyện thay đổi đôi chút |
 | Checkpoint | File trọng số của mạng đã huấn luyện xong |
 
-## 8. Nguồn và giấy phép
+## 8. Nguồn tham khảo
 
 - Kiến trúc và trọng số khởi tạo: [Silent-Face-Anti-Spoofing](https://github.com/minivision-ai/Silent-Face-Anti-Spoofing).
 - Công thức huấn luyện tham khảo: [light-weight-face-anti-spoofing](https://github.com/kprokofi/light-weight-face-anti-spoofing).
 - Bộ dữ liệu: CelebA-Spoof, LCC-FASD, CASIA-FASD. Khi tải, hãy tuân theo điều kiện sử dụng của từng bộ.
-- Notebook trong `training/` theo giấy phép MIT, xem [training/LICENSE](training/LICENSE).
 - Repo **không chứa** ảnh khuôn mặt, bộ dữ liệu, trọng số mạng hay bản thảo bài báo.
